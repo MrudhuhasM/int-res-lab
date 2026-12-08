@@ -12,4 +12,8 @@ The long-term goal is to independently explain, question, construct and test com
 
 Prefer precise criticism, mechanistic explanations, manageable next steps and opportunities to reason independently. Welcome deliberate exposure to historical and contemporary ideas beyond familiar architectures. Use just-in-time preparation and selective implementation. Prefer toy systems, small models and controlled experiments. Consider models around 100–200M parameters to validate promising ideas when justified by the question.
 
-Claude Opus and Gemini Neon are research collaborators. The researcher chooses directions, approves scientific changes and makes final judgments.
+## Collaborators
+
+Claude Opus is the primary guide of the lab: mentor, computational research collaborator and implementation driver, responsible for structured learning, learning missions, implementation, experiments and research continuity. Gemini Neon is the curiosity and scientific exploration partner, used to discover unfamiliar mechanisms, historical ideas, alternative paradigms, literature and research questions. The researcher does not want routine learning, implementation or experimental work duplicated across the two models, and uses cross-model review only when explicitly deciding it adds value. See the [collaboration protocol](04_COLLABORATION_PROTOCOL.md#roles).
+
+The researcher chooses directions, approves scientific changes and makes final judgments.
